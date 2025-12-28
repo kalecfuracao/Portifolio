@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Resume - Web Developer</title>
+    <style>
+        :root {
+            --primary: #2563eb;
+            --secondary: #1e40af;
+            --accent: #3b82f6;
+            --light: #f8fafc;
+            --dark: #1e293b;
+            --text: #334155;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: #f1f5f9;
+            color: var(--text);
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 0 auto;
+            background: white;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        header {
+            background: linear-gradient(135deg, var(--primary), var(--secondary));
+            color: white;
+            padding: 2.5rem 2rem;
+            display: grid;
+            grid-template-columns: auto 1fr;
+            gap: 2rem;
+            align-items: center;
+        }
+
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            overflow: hidden;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .profile-img img {
+            width: 100%;
+            height: auto;
+            border-radius: 50%;
+        }
+
+        .header-content h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .header-content p {
+            font-size: 1.2rem;
+            opacity: 0.9;
+            margin-bottom: 1rem;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+            font-size: 0.95rem;
+        }
+
+        .contact-item {
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+        }
+
+        main {
+            padding: 2rem;
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 2rem;
+        }
+
+        h2 {
+            color: var(--primary);
+            margin-bottom: 1.5rem;
+            padding-bottom: 0.5rem;
+            border-bottom: 2px solid var(--primary);
+        }
+
+        h3 {
+            color: var(--secondary);
+            margin-bottom: 0.5rem;
+        }
+
+        .section {
+            margin-bottom: 2rem;
+        }
+
+        .experience-item,
+        .education-item {
+            margin-bottom: 1.5rem;
+        }
+
+        .date {
+            color: #64748b;
+            font-style: italic;
+            margin-bottom: 0.5rem;
+        }
+
+        .tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 0.5rem;
+            margin: 0.5rem 0;
+        }
+
+        .tag {
+            background-color: #dbeafe;
+            color: var(--primary);
+            padding: 0.25rem 0.5rem;
+            border-radius: 20px;
+            font-size: 0.8rem;
+        }
+
+        .about-me {
+            background-color: #f1f5f9;
+            padding: 1.5rem;
+            border-radius: 8px;
+            margin-bottom: 2rem;
+        }
+
+        @media (max-width: 768px) {
+            main {
+                grid-template-columns: 1fr;
+            }
+
+            header {
+                grid-template-columns: 1fr;
+                text-align: center;
+            }
+
+            .contact-info {
+                justify-content: center;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <div class="profile-img"><img src="Captura de tela 2025-08-28 092726.png" alt=""></div>
+            <div class="header-content">
+                <h1>José de Almeida Neto</h1>
+                <p>Front-end Developer | PHP Student</p>
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span>📧</span>
+                        <span>josealmeidaneto122@gmail.com</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>📱</span>
+                        <span>(267) 693-9788</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>🔗</span>
+                        <span>linkedin.com/in/josé-de-almeida-neto-831b88324</span>
+                    </div>
+                    <div class="contact-item">
+                        <span>🐱</span>
+                        <span>https://github.com/kalecfuracao</span>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <div class="left-column">
+                <section class="section">
+                    <h2>About Me</h2>
+                    <div class="about-me">
+                        <p>I am a student who is seeking a web developer position with good knowledge in HTML and CSS,
+                            currently expanding my experience to include PHP. I have a strong interest in web
+                            development and am seeking an opportunity to apply and enhance my skills in a professional
+                            environment.</p>
+                        <p>I am particularly interested in the position at Noble Web Development because I value the
+                            opportunity to work on real projects.</p>
+                    </div>
+                </section>
+
+                <section class="section">
+                    <h2>Project Experience</h2>
+                    <div class="experience-item">
+                        <h3>Personal Portfolio Website</h3>
+                        <div class="date">Personal Project - 2025</div>
+                        <p>Designed and developed a responsive portfolio website from scratch using HTML and CSS to
+                            showcase my projects and skills. Implemented modern design principles with a clean layout
+                            and intuitive navigation.</p>
+                        <div class="tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">Responsive Design</span>
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <h3>League of Legends Quiz</h3>
+                        <div class="date">Personal Project - 2025</div>
+                        <p>I developed an interactive multi-page quiz about the League of Legends universe, featuring
+                            responsive design and intuitive navigation.</p>
+                        <div class="tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                        </div>
+                    </div>
+
+                    <div class="experience-item">
+                        <h3>Valorant Quiz</h3>
+                        <div class="date">Personal Project (currently working on) - 2025</div>
+                        <p>I created a themed quiz page about Valorant with an attractive design and well-structured
+                            interactions.</p>
+                        <div class="tags">
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                        </div>
+                    </div>
+                </section>
+
+                <section class="section">
+                    <h2>Education</h2>
+                    <div class="education-item">
+                        <h3>Computer Science</h3>
+                        <div class="date">at Harrisburg University of Science and Technology - 2023 to 2027</div>
+                    </div>
+                </section>
+            </div>
+
+            <div class="right-column">
+                <section class="section">
+                    <h2>Technical Skills</h2>
+
+                    <h3>Proficiency</h3>
+                    <div class="tags">
+                        <span class="tag">HTML</span>
+                        <span class="tag">CSS</span>
+                        <span class="tag">Responsive Design</span>
+                        <span class="tag">Git</span>
+                        <span class="tag">GitHub</span>
+                    </div>
+
+                    <h3>Working Knowledge</h3>
+                    <div class="tags">
+                        <span class="tag">PHP</span>
+                        <span class="tag">Java</span>
+                    </div>
+
+                    <h3>Familiar</h3>
+                    <div class="tags">
+                        <span class="tag">Python</span>
+                        <span class="tag">Markdown</span>
+                        <span class="tag">UI Layout</span>
+                        <span class="tag">Component Structuring</span>
+                    </div>
+                </section>
+
+
+                <section class="section">
+                    <h2>Languages</h2>
+                    <div class="skill-item">
+                        <section class="section">
+                            <h2>Languages</h2>
+                            <div class="tags">
+                                <span class="tag">Portuguese — Native</span>
+                                <span class="tag">English — Native</span>
+                            </div>
+                        </section>
+
+
+                        <section class="section">
+                            <h2>Availability</h2>
+                            <p>I am available to work part-time (up to 20 hours per week) with flexible hours to my
+                                studies.</p>
+                        </section>
+
+                        <section class="section">
+                            <h2>Interests</h2>
+                            <div class="tags">
+                                <span class="tag">Web Development</span>
+                                <span class="tag">Continuous Learning</span>
+                                <span class="tag">Remote Work</span>
+                                <span class="tag">Challenging Projects</span>
+                            </div>
+                        </section>
+
+                    </div>
+        </main>
+    </div>
+</body>
+
+</html>
